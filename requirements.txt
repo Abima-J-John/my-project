@@ -1,0 +1,9 @@
+streamlit
+insightface
+onnxruntime
+opencv-python-headless
+scikit-learn
+openpyxl
+pandas
+pillow
+numpy
